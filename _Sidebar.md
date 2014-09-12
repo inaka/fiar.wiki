@@ -1,0 +1,1 @@
+![](http://hoovermath.xtgem.com/images/background-image-vertical-lines-and-stripes-seamless-tileable-white-yellow-22rqnx_1_thumb.png)
