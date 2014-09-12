@@ -122,7 +122,7 @@ GET /matches/
 >      "updated_at":"2014-9-12T15:47:20.000000Z"
 >  }
 >  {
->      "id":390,
+>      "id":391,
 >      "player1":"Aki",
 >      "player2":"Brujo",
 >      "status":"won",
