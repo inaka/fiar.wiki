@@ -141,12 +141,13 @@ GET /matches/
 Play in a existing match. 
 
 A `400` status code will be returned in the following cases:
-- No `match_id` provided.
-- No `column` provided.
-- Move invalid.
+- Bad `match_id` provided.
+
+A `404` status code will be returned in the following cases:
+- nonexistent `match_id`.
 
 ```
-POST /matches
+PUT /matches/:match_id
 ```
 
 **Input**
