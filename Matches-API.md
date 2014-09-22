@@ -18,8 +18,7 @@ POST /matches
 
 | Name | Type | Description |
 |------|------|-------------|
-| player1 | string | **Required**. Name of the player one. |
-| player2 | string | **Required**. Name of the player two. |
+| player2 | string | **Required** **Unique**. Name of the player two. |
 
 > **Headers**: 
 > ```
@@ -29,14 +28,13 @@ POST /matches
 > **Body**:
 > ```javascript
 > {
->     "player1":"Juan",
 >     "player2":"Fede"
 > }
 > ```
 
 **Response**
 
-> **Status**: `201`
+> **Status**: `200`
 
 > **Body**:
 > ```javascript
@@ -94,7 +92,7 @@ GET /matches/:match_id
 
 ### Get matches
 
-Retrieve the list of active matches.
+Retrieve the list of active matches of player.
 
 A `204` status code will be returned in the following cases:
 - No match was found active.
