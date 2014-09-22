@@ -36,7 +36,7 @@ POST /users
 > **Body**:
 > ```javascript
 > {
->     "id:1
+>     "id":1
 >     "username":"Juan"
 >     "pass":"0d7d0c0c422f6df6"
 >     "created_at":"2014-09-22 16:13:54"
