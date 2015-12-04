@@ -1,0 +1,1 @@
+In order to use it locally with Docker, copy your (or some) private id_rsa to project path. This is needed for the app to clone some dependencies
